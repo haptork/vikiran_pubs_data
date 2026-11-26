@@ -1,0 +1,14 @@
+{
+  "diameter_definition": "stored circular_diameter = 2 sqrt(hull_area / pi), hull_area = alpha-shape area of the loop projected onto its habit plane",
+  "n_components": 16392,
+  "dose_relative_tolerance": 0.05,
+  "obstacle_population": "Recognized significant interstitial 111/100 loop components; no TEM filter",
+  "all_four_included_in_figure": true,
+  "strengthening_parameters": {
+    "alpha_loop": 0.15,
+    "mu_GPa": 161.0,
+    "taylor_factor": 3.06,
+    "b_mobile_nm": 0.2741
+  },
+  "strengthening_interpretation": "Conditional loop-only increment, evaluated per trajectory before averaging"
+}

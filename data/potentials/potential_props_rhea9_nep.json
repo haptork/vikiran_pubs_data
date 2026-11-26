@@ -1,0 +1,160 @@
+{
+ "motifs": {
+  "model": "ref_rhea9_nep2026",
+  "e_bulk_at_dft_a0": -12.953638052429753,
+  "ws": {
+   "c15_2": {
+    "int": 6,
+    "vac": 4,
+    "converged": true
+   },
+   "triangle_2": {
+    "int": 1,
+    "vac": 0,
+    "converged": true
+   },
+   "hexagon_4": {
+    "int": 4,
+    "vac": 0,
+    "converged": true
+   },
+   "db111": {
+    "int": 1,
+    "vac": 0,
+    "converged": true
+   },
+   "db110": {
+    "int": 1,
+    "vac": 0,
+    "converged": true
+   },
+   "db100": {
+    "int": 1,
+    "vac": 0,
+    "converged": true
+   },
+   "plate100_n2": {
+    "int": 2,
+    "vac": 0,
+    "converged": true
+   },
+   "plate100_n3": {
+    "int": 3,
+    "vac": 0,
+    "converged": true
+   },
+   "plate100_n4": {
+    "int": 4,
+    "vac": 0,
+    "converged": true
+   },
+   "par111c_n2": {
+    "int": 2,
+    "vac": 0,
+    "converged": true
+   },
+   "par111c_n3": {
+    "int": 3,
+    "vac": 0,
+    "converged": true
+   },
+   "par111c_n4": {
+    "int": 4,
+    "vac": 0,
+    "converged": true
+   }
+  },
+  "Ef_111": 11.257141167522605,
+  "gap110": 0.26688528822887747,
+  "gap100": 0.6772990354284047,
+  "Eb2": 2.9859246356259064,
+  "Eb3": 7.105011424766872,
+  "Eb4": 12.09732981858133,
+  "Binc3": 4.119086789140965,
+  "Binc4": 4.9923183938144575,
+  "c15_placement": 6.9663731657938115,
+  "triangle_placement": 0.7428559897675768,
+  "hexagon_placement": 2.027329982016454,
+  "plate_pref_n2": 3.152086075177067,
+  "plate_pref_n3": 6.821255219208979,
+  "plate_pref_n4": 9.237418781106498,
+  "Ef_motifs": {},
+  "E_rlx": {
+   "c15_2": -3237.8220583470847,
+   "triangle_2": -3244.045575523111,
+   "hexagon_4": -3255.2655004836315,
+   "db111": -3240.106009992345,
+   "db110": -3239.8391247041163,
+   "db100": -3239.428710956917,
+   "plate100_n2": -3241.6363454377015,
+   "plate100_n3": -3243.7827599677175,
+   "plate100_n4": -3248.0554116845415,
+   "par111c_n2": -3244.7884315128786,
+   "par111c_n3": -3250.6040151869265,
+   "par111c_n4": -3257.292830465648
+  },
+  "seconds": 17.4
+ },
+ "vacancies": {
+  "Ef": {
+   "V1": 3.316,
+   "V2_1NN": 6.256,
+   "V2_2NN": 6.519,
+   "V2_3NN": 6.743,
+   "V2_4NN": 6.62,
+   "V2_5NN": 6.605,
+   "V3_compact": 9.147,
+   "V3_113": 9.311,
+   "V3_223": 9.844,
+   "V4_compact": 11.479,
+   "V4_planar": 11.895,
+   "V5_compact": 13.823,
+   "V6_compact": 15.729,
+   "V6_planar": 17.702
+  },
+  "B": {
+   "V2_1NN": 0.376,
+   "V2_2NN": 0.113,
+   "V2_3NN": -0.111,
+   "V2_4NN": 0.012,
+   "V2_5NN": 0.027,
+   "V3_compact": 0.801,
+   "V3_113": 0.637,
+   "V3_223": 0.104,
+   "V4_compact": 1.785,
+   "V4_planar": 1.369,
+   "V5_compact": 2.757,
+   "V6_compact": 4.167,
+   "V6_planar": 2.194
+  },
+  "B_inc": {
+   "V3": 0.425,
+   "V4": 0.984,
+   "V5": 0.972,
+   "V6": 1.41
+  },
+  "survived": {
+   "V1": true,
+   "V2_1NN": true,
+   "V2_2NN": true,
+   "V2_3NN": true,
+   "V2_4NN": true,
+   "V2_5NN": true,
+   "V3_compact": true,
+   "V3_113": true,
+   "V3_223": true,
+   "V4_compact": true,
+   "V4_planar": true,
+   "V5_compact": true,
+   "V6_compact": true,
+   "V6_planar": true
+  },
+  "gates": {
+   "physics: every cluster a genuine minimum (WS)": true,
+   "physics: compact V3 lowest isomer": "True",
+   "physics: compact V4 below planar": "True",
+   "risk: V2 binding <= +0.3 eV at 1NN and 2NN": "False"
+  },
+  "accuracy": {}
+ }
+}

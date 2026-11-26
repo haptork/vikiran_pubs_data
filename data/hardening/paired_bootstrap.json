@@ -1,0 +1,37 @@
+{
+  "n_resamples": 10000,
+  "seed": 2083,
+  "paired_trials": {
+    "DND-20keV": [
+      2,
+      3,
+      4,
+      5
+    ],
+    "DND-50keV": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "SNAP-50keV": [
+      1,
+      2,
+      4,
+      5
+    ]
+  },
+  "early_spread_percentile_95": [
+    4.48830781623711,
+    7.319055317789428
+  ],
+  "late_spread_percentile_95": [
+    1.5766592850540986,
+    1.9428675320892461
+  ],
+  "reduction_factor_percentile_95": [
+    2.699024577134489,
+    4.136184964014843
+  ],
+  "note": "Exploratory descriptive resampling, not a pre-specified significance test or asymptote estimate."
+}

@@ -1,0 +1,41 @@
+{
+ "model": "ref_rhea9_nep2026",
+ "kind": "nep",
+ "date": "2026-11-26 16:25",
+ "protocol": "fast_suite.py v1 (2026-09-02): Ta-panel fast suite + screw",
+ "state": {
+  "a0": 3.186221784026294,
+  "e_bulk": -12.95371711414576
+ },
+ "timings": {
+  "a0": 2.2,
+  "defects": 6.5
+ },
+ "validators": {
+  "a0": {
+   "status": "OK",
+   "result": {
+    "properties": {
+     "a0": 3.186221784026294,
+     "e_bulk_eV_atom": -12.95371711414576,
+     "B_eos_GPa": 298.87681736962156
+    }
+   }
+  },
+  "defects": {
+   "status": "OK",
+   "result": {
+    "properties": {
+     "vac": 3.334844149652781,
+     "sia_db_111": 11.125805761754181,
+     "sia_db_110": 11.38510913032309,
+     "sia_db_100": 11.805952921024927,
+     "sia_oct": 11.884493304864863,
+     "sia_tet": 11.912488610987511
+    },
+    "errors": {},
+    "score": 0.39813759370276625
+   }
+  }
+ }
+}

@@ -1,0 +1,9 @@
+property,group,DFT_eV,tolerance_eV,DND-BN_eV,SNAP_eV,RHEA_NEP_eV
+E_f vacancy,vacancy,3.31,0.30,3.56,3.23,3.335
+V2 1NN binding,vacancy,-0.09,0.30,0.60,0.54,0.376
+V6 compact binding,vacancy,2.44,0.30,6.38,5.36,4.167
+E_f <111> SIA,interstitial,10.34,0.30,9.55,9.74,11.126
+<100>-<111> gap,interstitial,2.02,0.30,2.12,1.15,0.677
+<110>-<111> gap,interstitial,0.28,0.15,0.48,0.08,0.267
+<100> platelet penalty n=4,interstitial,9.76,2.44,10.40,4.99,9.237
+C15 ring above compact pair,C15,5.59,1.3975,3.96,-0.17,6.966
